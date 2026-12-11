@@ -49,8 +49,7 @@ server staat, mag volgens bunq standaard meer. Wie het in handen krijgt, kan mog
 Zo beperk je het risico:
 
 1. **Vink bij het koppelen alleen de potrekening aan.** Controleer daarna dat
-   `php koppel.php` maar één rekening toont. Of alle rechten hierboven strikt tot die
-   rekening beperkt blijven, hebben we in de documentatie van bunq niet kunnen vaststellen.
+   `php koppel.php` maar één rekening toont.
 2. **Keur nooit een betaling goed die je niet herkent.**
 3. Gebruik een hostingaccount zonder andere websites, met een uniek wachtwoord en
    tweestapsverificatie. Verbind alleen via SSH of SFTP.
