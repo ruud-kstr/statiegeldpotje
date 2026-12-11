@@ -128,7 +128,8 @@ Notities zijn zichtbaar voor iedereen.
 
 ## Licentie
 
-GPL-3.0, zie [LICENSE](LICENSE).
+GPL-3.0, zie [LICENSE](LICENSE). Het GitHub-icoon onder de bon komt uit
+[Octicons](https://github.com/primer/octicons) (MIT-licentie, © GitHub Inc.).
 
 Statiegeldpotje is een onafhankelijk project en is niet verbonden aan of goedgekeurd
 door bunq. Gebruik is op eigen risico.

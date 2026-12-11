@@ -27,3 +27,4 @@ a { display:flex; align-items:center; justify-content:center; min-height:48px; c
 .zwart { background:#222; color:#fff; border:2px solid #222; }
 a:focus-visible, summary:focus-visible { outline:3px solid #1d5fd1; outline-offset:2px; }
 .streepjes { height:44px; background:repeating-linear-gradient(90deg,#222 0 2px,transparent 2px 5px,#222 5px 9px,transparent 9px 11px); }
+.github { width:44px; min-height:44px; margin:-8px auto 24px; color:#B0ABA1; }

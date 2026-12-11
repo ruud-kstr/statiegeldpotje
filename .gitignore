@@ -1,0 +1,11 @@
+# Eigen instellingen en gegevens: nooit op GitHub
+prive/config.php
+ophalen/config.php
+prive/data/*
+ophalen/data/*
+!prive/data/.gitkeep
+!ophalen/data/.gitkeep
+
+.DS_Store
+*.zip
+.env
