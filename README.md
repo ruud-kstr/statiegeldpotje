@@ -3,6 +3,12 @@
 Een openbare kassabon voor het statiegeld van je afdeling, club of studentenhuis.
 Iedereen ziet wat er in de pot zit en kan zelf bijdragen via bunq.me.
 
+<p align="center">
+  <img src="docs/screenshot.png" width="390" alt="De statiegeldbon met voorbeeldgegevens: rubrieken, saldo en twee knoppen om in te leggen">
+</p>
+
+<p align="center"><em>Voorbeeldgegevens</em></p>
+
 ## Wat je krijgt
 
 - Het saldo, met een gele markeerstreep
